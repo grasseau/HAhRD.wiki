@@ -1,0 +1,7 @@
+# HAhRD project (HPC Algorithms for high Resolution Detectors)
+
+The aim of this project is to investigate new methods based on statistics, Machine Learning, and/or image processing for high resolution detectors or sub-detectors in HEP. In addition, the studied algorithms must have all the good properties (parallel and vectorized) to run efficiently on extensible processor and GPU platforms (High Performance Computing). This project will be achieved with a strong collaboration with physicists.
+
+## Scientific description
+
+## [GSOC'18 proposal](GSOC-18-proposal)
