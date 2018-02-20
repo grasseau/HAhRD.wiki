@@ -8,5 +8,5 @@
  * Open Source tools 
  * GPUs platforms
 
-## GSOC Scheduling](https://developers.google.com/open-source/gsoc/timeline)
+## [GSOC Scheduling](https://developers.google.com/open-source/gsoc/timeline)
 * Be sure being at full time work during the period may-august ```???``` GSOC. If not, we will not validate the concerned period. 
