@@ -17,24 +17,17 @@ The showers of electromagnetic particles (electrons, positrons, photons) are loc
 
 ![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-particle.png)
 
-
-![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-hadron.png)
-![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-particle.png)
-
 The hadron showers (pions, kaons, neutrons, protons, etc..) develop deeper in the calorimeter and are subjects to fluctuations and can give rise to secondary showers. 
 
 ![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-hadron.png)
 
-The proton-proton collisions producing the rare processes the physicists are interested in usually feature between tens and hundreds of particules that should all be reconstructed individually. There are however multiple additional proton-proton collisions occuring at each bunnch crossing. In the future data-taking conditions of HGCAL, there will be ~200 pile-up events. As a result, there will be thousands of particles impiging the calorimeters and creating (low energy) showers therein.
+The proton-proton collisions producing the rare processes the physicists are interested in usually feature between tens and hundreds of particles that should all be reconstructed individually. There are however multiple additional proton-proton collisions occurring at each bunch crossing. In the future data-taking conditions of HGCAL, there will be ~200 pile-up events. As a result, there will be thousands of particles impiging the calorimeters and creating (low energy) showers therein.
 
 The reconstruction program is in charge of reconstructing the showers. The information is combined with the tracker information; this combination process is not in the scope of this project. In the default reconstruction of CMS, clusters of adjacent hits are built. The clusters thus reconstructed are supposed to correspond to the showers of the impiging particles. The energy, EE, of a cluster is computed by simply summing the energies of the hits attributed to that cluster. Sometimes, we will use the wording "transverse energy", ETET. The energy and the transverse energies are measured in GeVGeV. 
 
 ![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-detector.png)
 
 
-
-
-
 The hadron showers (pions, kaons, neutrons, protons, etc..) develop deeper in the calorimeter and are subjects to fluctuations and can give rise to secondary showers. 
 
 ![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-hadron.png)
@@ -42,3 +35,5 @@ The hadron showers (pions, kaons, neutrons, protons, etc..) develop deeper in th
 The proton-proton collisions producing the rare processes the physicists are interested in usually feature between tens and hundreds of particules that should all be reconstructed individually. There are however multiple additional proton-proton collisions occuring at each bunnch crossing. In the future data-taking conditions of HGCAL, there will be ~200 pile-up events. As a result, there will be thousands of particles impiging the calorimeters and creating (low energy) showers therein.
 
 The reconstruction program is in charge of reconstructing the showers. The information is combined with the tracker information; this combination process is not in the scope of this project. In the default reconstruction of CMS, clusters of adjacent hits are built. The clusters thus reconstructed are supposed to correspond to the showers of the impiging particles. The energy, EE, of a cluster is computed by simply summing the energies of the hits attributed to that cluster. Sometimes, we will use the wording "transverse energy", ETET. The energy and the transverse energies are measured in GeVGeV. 
+
+![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-em-particle.png)
