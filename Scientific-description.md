@@ -1,4 +1,4 @@
-The High \theta Granularity CALorimeter (HGCAL) is a project of a new subdetector for the Compact Muon Solenoid detector at the Large Hadron Collider (LHC).
+The High Granularity CALorimeter (HGCAL) is a project of a new subdetector for the Compact Muon Solenoid detector at the Large Hadron Collider (LHC).
 
 ![cms](https://github.com/grasseau/test/blob/master/Documentation/cms-detector.png)
 
@@ -7,7 +7,7 @@ The measurement is a destructive measurement in the sense that the initial parti
 
 ![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-detector.png)
 
-The detector is organized in layers: 28 layers in the CE-E part, which is in pure silicon, and 12+12 layeres in the CE-H part. There are actually two HGCAL detectors, one located at z>0z>0, the other at z<0z<0. Only the z>0z>0 endcap is represented above.
+The detector is organized in layers: 28 layers in the CE-E part, which is in pure silicon, and 12+12 layers in the CE-H part. There are actually two HGCAL detectors, one located at z > 0, the other at z < 0. Only the z>0 endcap is represented above.
 
 ![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-plane.png)
 
