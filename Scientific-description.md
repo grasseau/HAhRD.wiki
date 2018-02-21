@@ -23,12 +23,12 @@ The hadron showers (pions, kaons, neutrons, protons, etc..) develop deeper in th
 
 The proton-proton collisions producing the rare processes the physicists are interested in usually feature between tens and hundreds of particles that should all be reconstructed individually. There are however multiple additional proton-proton collisions occurring at each bunch crossing. In the future data-taking conditions of HGCAL, there will be ~200 pile-up events. As a result, there will be thousands of particles impiging the calorimeters and creating (low energy) showers therein.
 
-The reconstruction program is in charge of reconstructing the showers. The information is combined with the tracker information; this combination process is not in the scope of this project. In the default reconstruction of CMS, clusters of adjacent hits are built. The clusters thus reconstructed are supposed to correspond to the showers of the impiging particles. The energy, E, of a cluster is computed by simply summing the energies of the hits attributed to that cluster. Sometimes, we will use the wording "transverse energy", *Et*. The energy and the transverse energies are measured in *GeV*. 
+The reconstruction program is in charge of reconstructing the showers. The information is combined with the tracker information; this combination process is not in the scope of this project. In the default reconstruction of CMS, clusters of adjacent hits are built. The clusters thus reconstructed are supposed to correspond to the showers of the impiging particles. The energy, E, of a cluster is computed by simply summing the energies of the hits attributed to that cluster. Sometimes, we will use the wording "transverse energy", Et. The energy and the transverse energies are measured in GeV. 
 
 ![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-em-particle.png)
 
-The transverse energy is computed as E_T=E*sin(\theta)$. The $\theta$ angle is computed from the position of 
-the cluster with respect to the $(0,0,0)$ (where the collisions occur).
+The transverse energy is computed as Et = E*sin(theta). The theta angle is computed from the position of 
+the cluster with respect to the (0,0,0) (where the collisions occur).
 In the beginning of the project, we will concentrate on finding and computing the characteristics of electromagnetic showers (photons) of relatively high energy entering the HGCAL, in presence of pile-up events.
 
 The inputs will be of two kinds:
