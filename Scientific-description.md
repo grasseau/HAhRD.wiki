@@ -27,7 +27,7 @@ The reconstruction program is in charge of reconstructing the showers. The infor
 
 ![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-em-particle.png)
 
-The transverse energy is computed as $E_T=E*sin(\theta)$. The $\theta$ angle is computed from the position of 
+The transverse energy is computed as E_T=E*sin(\theta)$. The $\theta$ angle is computed from the position of 
 the cluster with respect to the $(0,0,0)$ (where the collisions occur).
 In the beginning of the project, we will concentrate on finding and computing the characteristics of electromagnetic showers (photons) of relatively high energy entering the HGCAL, in presence of pile-up events.
 
