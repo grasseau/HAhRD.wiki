@@ -6,3 +6,7 @@ The Compact Muon Solenoid is one of the two multi-purpose detectors collecting t
 The measurement is a destructive measurement in the sense that the initial particle is destroyed in the process. A first interaction with the absorber material of the detector, creating daughter particles that will in-turn interact and produce other particles. It thus creates a "shower" of particles. The process stops when the energies of the particles of the shower are too small to interact. The daughter particles deposit is detected in the active parts of the detector, which mostly consists of silicon censors in the case of HGCAL.
 
 ![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-detector.png)
+
+The detector is organized in layers: 28 layers in the CE-E part, which is in pure silicon, and 12+12 layeres in the CE-H part. There are actually two HGCAL detectors, one located at z>0z>0, the other at z<0z<0. Only the z>0z>0 endcap is represented above.
+
+![cms](https://github.com/grasseau/test/blob/master/Documentation/hgcal-plane.png)
