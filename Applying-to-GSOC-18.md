@@ -5,9 +5,12 @@
 
 
 ## Proposed scheduling
-The first step is to 
+Based on our GSOC'18 proposal and the guides below, the applicant must send a detail scheduling during the 'coding period' with the technology used and the expected production deadline. 
  * Open Source tools 
  * GPUs platforms
+
+## Evaluating the candidates
+Most of you are graduated with a Bachelor's degree Computer Science and undergraduate students in Master's degree. You all know deeply Python, C++, and so on, and providing you a test on CNN, fixing  tools/environments, that could disadvantage the students which are unfamiliar with the given tool-set/environment, is not the best way to select candidate. In this context we are going to ask you some questions about your project view (for example what is in our own opinion the best tool suite to implement CNN, ...).
 
 ## [GSOC Scheduling](https://developers.google.com/open-source/gsoc/timeline)
 * Be sure being at full time work during the period may-august ```???``` GSOC. If not, we will not validate the concerned period. 
