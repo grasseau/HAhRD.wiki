@@ -4,7 +4,7 @@ The GSOC'18 objectives are to build an processing chain with CNN for 3D-images c
  * Building this processing chain with standard tools in CNN (TensorFlow, ...)
  * Using python as much as possible 
  * Embedding the time consuming subroutines with C++ extensions
- * Make visualization tools to have a feed back about  the different stages of the CNN (convolution, 
+ * Make visualization tools to have a feed back about  the different stages of the CNN (convolution, pooling, rectifier function, ...)
  * Using our GPUs platforms.
 
 ## Difficulties
