@@ -8,5 +8,5 @@ The GSOC'18 objectives are to build an processing chain with CNN for 3D-images c
  * Using our GPUs platforms.
 
 ## Difficulties
- * Hexagonal mesh: adapting of the hexagonal meshes to the standard CNN tools
+ * Hexagonal mesh: adapting the hexagonal meshes to the standard CNN tools
  * 3D-images: displaying the 3D-images for the different stages of the processing chain 
