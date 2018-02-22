@@ -12,5 +12,5 @@ For more about the scheduling please see the [GSOC Scheduling](https://developer
 ## Evaluating the candidates
 Most of you are graduated with a Bachelor's degree Computer Science and undergraduate students in Master's degree. You all know deeply Python, C++, and so on, and providing you a test on CNN, fixing  tools/environments, that could disadvantage the students which are unfamiliar with the given tool-set/environment, is not the best way to select candidate. In this context we are going to ask you some questions about your project view (for example what is in our own opinion the best tool suite to implement CNN, ...).
 
-## Be sure being at full time work during the coding period May 14 - 16 August
-If not, we will not validate the concerned period. 
+## Be sure being at full time work during the coding period May 14 - August 16
+If not, we will not validate the concerned period. It is not an internship.
