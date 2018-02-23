@@ -5,4 +5,4 @@ The data needs to the CNN classification are in ROOT files (not interesting for 
 
 ## Starting code
 
-The [starting code](https://github.com/grasseau/HAhRD/blob/master/GSOC18/processing.ipynb) is a simple python code, performing a post-processing to analyze the current clustering algorithm. All python tools are in this file to get all data for CNN processing.
+The [starting code](https://github.com/grasseau/HAhRD/blob/master/GSOC18/processing.ipynb) is a simple python code, performing a post-processing to analyze the current clustering algorithm. All python tools are in this file to get all data for CNN processing. To run it, please, download it (processing.ipynb) an run with Jupyter notebook or adapt the Jupyter file to simple python file. The path to the input ROOT file must be adjusted.
