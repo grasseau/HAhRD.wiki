@@ -2,4 +2,4 @@ The current clustering is based on an image processing algorithm which basically
 
 The main routine can be found [here](https://github.com/CMS-HGCAL/cmssw/blob/91X/RecoLocalCalo/HGCalRecAlgos/src/HGCalImagingAlgo.cc#L67)
 
-![Global view of an event in HGCAL](hhh)
+![Global view of an event in HGCAL](https://github.com/grasseau/HAhRD/blob/master/Documentation/)
