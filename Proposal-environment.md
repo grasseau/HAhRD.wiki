@@ -11,7 +11,6 @@ This proposal / project benefits of the knowledge and experience of the [CMS col
 
 ## Technical environment
 
-We already a GPUs platform which is now outdated (K20, Xeon Phi, NVidia Titan) but we are purchasing a new GPUs plaform with 2 x NVidia Volta V100. They are planned to be bought by the end of March and installed by the end of April.
+We already have a GPUs platform which is now outdated (K20, Xeon Phi, NVidia Titan) but we are purchasing a new GPUs platform with 2 x NVidia Volta V100. They are planned to be bought by the end of March and installed by the end of April.
 A login will be provided for the selected applicant.
-For 
 
