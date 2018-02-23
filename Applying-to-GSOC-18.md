@@ -26,6 +26,7 @@ Guidelines for the scheduling:
 Other possibilities, other ways to evaluate CNN by structuring images
  * processing by planes (2D-images)
  * processing by energy scales
+ * having 2 different processing : one per type of layers (CE-E planes, CE-M planes)
 ## Evaluating the candidates
 Most of you are graduated with a Bachelor's degree Computer Science and undergraduate students in Master's degree. You all know deeply Python, C++, and so on, and providing you a test on CNN, fixing  tools/environments, that could disadvantage the students which are unfamiliar with the given tool-set/environment, is not the best way to select candidate. In this context we are going to ask you some questions about your project view (for example what is in our own opinion the best tool suite to implement CNN, ...). At final, we must provide to GSOC organizers an ordered list of 3 candidates who match well with our proposal.
 
