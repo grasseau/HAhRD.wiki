@@ -15,7 +15,7 @@ Guidelines:
  * using GPUs platforms / optimization (C++ embedded)
  * visualizing the different stages of the chain
  * coding the module which computes the quality of the classification (compare with the current method used)
- * learning step on simple particles (for example photons with high energy)
+ * learning step on simple user-cases (for example photons with high energy)
  * Test / Evaluating the quality of the pipeline on simple particles
  * Adjust the Software chain
  * learning step on more complex clusters
