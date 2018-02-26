@@ -1,3 +1,5 @@
+# GSOC'18 proposal: 3D-Clustering
+
 ## Building the Software Machinery with CNN
 
 The GSOC'18 objectives are to build an processing chain with CNN for 3D-images coming from the HGCAL detector. The requirements for this project are:
