@@ -27,7 +27,7 @@ The hexagons show the small individual detector modules. Note the difference on 
 T**he censors have a hexagonal geometry (called here cells) and they grouped into bigger hexagons called modules (see the picture below).**
 
 | ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hexagonal-cells.png) | 
-Smallest detector *module*: <br/> -  The individual hexagonal *cells* are the actual sensitive detector units. <br/> They correspond to the so-called reconstructed hits (“rechits”) <br/>  - In this type of module, the cells have an area of 1cm^2 |
+Smallest detector *module*: <br/> -  The individual hexagonal *cells* are the actual sensitive detector units. <br/> They correspond to the so-called reconstructed hits (“rechits”) <br/>  - In this type of module, the cells have an area of 1cm^2 <br/> - Cells of 0.5cm^2 area are located in the dark green & orange areas of the upper plot |
 | --- | :--- |
 
 
