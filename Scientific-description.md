@@ -6,8 +6,8 @@ The Compact Muon Solenoid is one of the two multi-purpose detectors collecting t
 The measurement is a destructive measurement in the sense that the initial particle is destroyed in the process. A first interaction with the absorber material of the detector, creating daughter particles that will in-turn interact and produce other particles. It thus creates a "shower" of particles. The process stops when the energies of the particles of the shower are too small to interact. The daughter particles deposit is detected in the active parts of the detector, which mostly consists of silicon censors in the case of HGCAL.
 
 
-| ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/endcaps.png) |  _This image shows a single HGCAL “endcap”, i.e. one of the two detectors where the particles from the collisions enter_ |
-| --- | --- |
+| ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/endcaps.png) |  <br/> <br/>  <br/> <br/>  <br/> <br/> <br/> <br/> _This image shows a single HGCAL “endcap”, <br/> i.e. one of the two detectors where the particles <br/> from the collisions enter_ |
+| --- | :--- |
 
  [cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hgcal-detector.png) |
 
