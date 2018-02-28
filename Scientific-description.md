@@ -29,9 +29,8 @@ The hexagons show the small individual detector _modules_. Note the difference o
 
 **The censors have a hexagonal geometry called here _cells_, and they grouped into bigger hexagons called _modules_ (see the picture below).**
 
-
-| ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hexagonal-cells.png) | 
-<br/> <br/> Smallest detector *module*: <br/> -  The individual hexagonal _cells_ are the actual sensitive detector units. <br/> They correspond to the so-called reconstructed hits (“rechits”) <br/>  There two kinds of resolutions for the _modules_: <br/> - for region far from the center of the plane (beam line), the cells have an area of 1cm^2 (low resolution - pale green & orange hexagon of the above plot) <br/> - for region near the center of the plane (beam line), the cells are 0.5cm^2 area are located in the (high resolution - dark green & orange hexagon of the above plot) |
+| <img src="https://github.com/grasseau/HAhRD/blob/master/Documentation/hexagonal-cells.png" alt="cms" width="600" height="300">  | 
+ Smallest detector *module*: <br/> -  The individual hexagonal _cells_ are the actual sensitive detector units.  They correspond to the so-called reconstructed hits (“rechits”).  <br/> There two kinds of resolutions for the _modules_: <br/> - for region far from the center of the plane (beam line), the cells have an area of 1cm^2 (low resolution - pale green & orange hexagon of the above plot) <br/> - for region near the center of the plane (beam line), the cells are 0.5cm^2 area are located in the (high resolution - dark green & orange hexagon of the above plot) |
 | --- | :--- |
 
 
