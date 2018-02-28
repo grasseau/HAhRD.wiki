@@ -18,16 +18,20 @@ The detector is organized in layers: 28 layers in the CE-E part, which is in pur
 <!--- ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hgcal-plane.png) --->
 
 **Frontal view of two different detector layers (layout).
-The hexagons show the small individual detector modules. Note the difference on the inner and outer edges.**
+The hexagons show the small individual detector _modules_. Note the difference on the inner and outer edges.**
 
-| ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/plane-0.png) |
- ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/plane-1.png) |
-| -- | --  |
+<!--- <img src="url" alt="alt text" width="whatever" height="whatever"> -->
 
-T**he censors have a hexagonal geometry (called here cells) and they grouped into bigger hexagons called modules (see the picture below).**
+| <img src="https://github.com/grasseau/HAhRD/blob/master/Documentation/plane-0.png" alt="cms" width="300" height="300"> | <img src="https://github.com/grasseau/HAhRD/blob/master/Documentation/plane-1.png" alt="cms" width="300" height="300"> |
+| --- | :--- |
+
+
+
+**The censors have a hexagonal geometry called here _cells_, and they grouped into bigger hexagons called _modules_ (see the picture below).**
+
 
 | ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hexagonal-cells.png) | 
-Smallest detector *module*: <br/> -  The individual hexagonal *cells* are the actual sensitive detector units. <br/> They correspond to the so-called reconstructed hits (“rechits”) <br/>  - In this type of module, the cells have an area of 1cm^2 <br/> - Cells of 0.5cm^2 area are located in the dark green & orange areas of the upper plot |
+<br/> <br/> Smallest detector *module*: <br/> -  The individual hexagonal _cells_ are the actual sensitive detector units. <br/> They correspond to the so-called reconstructed hits (“rechits”) <br/>  There two kinds of resolutions for the _modules_: <br/> - for region far from the center of the plane (beam line), the cells have an area of 1cm^2 (low resolution - pale green & orange hexagon of the above plot) <br/> - for region near the center of the plane (beam line), the cells are 0.5cm^2 area are located in the (high resolution - dark green & orange hexagon of the above plot) |
 | --- | :--- |
 
 
