@@ -5,9 +5,10 @@ The High Granularity CALorimeter (HGCAL) is a project of a new sub-detector for 
 The Compact Muon Solenoid is one of the two multi-purpose detectors collecting the information of the collisions (mostly proton-proton) produced by the LHC. It has been taking data since 2009. At the end of 2023, the current endcap calorimeters will have to be replaced. Indeed, due to the irradiation caused by the particles, the intrinsic properties will be too degraded for the next high luminosity data-taking period. The calorimeter is in charge of measuring the energy and the positions of the particles that enter into the detector. The calorimeter brings as well information on the type of particles (photon or electron or hadrons).
 The measurement is a destructive measurement in the sense that the initial particle is destroyed in the process. A first interaction with the absorber material of the detector, creating daughter particles that will in-turn interact and produce other particles. It thus creates a "shower" of particles. The process stops when the energies of the particles of the shower are too small to interact. The daughter particles deposit is detected in the active parts of the detector, which mostly consists of silicon censors in the case of HGCAL.
 
-![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/endcaps.png)
 
-_This image shows a single HGCAL “endcap”, i.e. one of the two detectors where the particles from the collisions enter_
+| ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/endcaps.png) | [cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hgcal-detector.png) |
+| --- | --- |
+| _This image shows a single HGCAL “endcap”, i.e. one of the two detectors where the particles from the collisions enter_ | |
 
 ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hgcal-detector.png)
 _Schematic view of the detector cross-section_
