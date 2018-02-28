@@ -6,25 +6,25 @@ The Compact Muon Solenoid is one of the two multi-purpose detectors collecting t
 The measurement is a destructive measurement in the sense that the initial particle is destroyed in the process. A first interaction with the absorber material of the detector, creating daughter particles that will in-turn interact and produce other particles. It thus creates a "shower" of particles. The process stops when the energies of the particles of the shower are too small to interact. The daughter particles deposit is detected in the active parts of the detector, which mostly consists of silicon censors in the case of HGCAL.
 
 
-| ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/endcaps.png) |  <br/> <br/>  <br/> <br/>  <br/> <br/> <br/> <br/> _This image shows a single HGCAL “endcap”, <br/> i.e. one of the two detectors where the particles <br/> from the collisions enter_ |
+| ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/endcaps.png) |  <br/> <br/>  <br/> <br/>  <br/> <br/> <br/> <br/> This image shows a single HGCAL “endcap”, <br/> i.e. one of the two detectors where the particles <br/> from the collisions enter |
 | --- | :--- |
 
 
-_Schematic view of the detector cross-section_ <br/>
+**Schematic view of the detector cross-section** <br/>
 ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hgcal-detector.png) 
 
 The detector is organized in layers: 28 layers in the CE-E part, which is in pure silicon, and 12+12 layers in the CE-H part. There are actually two HGCAL detectors, one located at z > 0, the other at z < 0. Only the z>0 endcap is represented above.
 
 <!--- ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hgcal-plane.png) --->
 
-_Frontal view of two different detector layers (layout).
-The hexagons show the small individual detector modules. Note the difference on the inner and outer edges._
+**Frontal view of two different detector layers (layout).
+The hexagons show the small individual detector modules. Note the difference on the inner and outer edges.**
 
 | ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/plane-0.png) |
  ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/plane-1.png) |
 | -- | --  |
 
-The censors have a hexagonal geometry (called here cells) and they grouped into bigger hexagons called modules (see the picture below).
+T**he censors have a hexagonal geometry (called here cells) and they grouped into bigger hexagons called modules (see the picture below).**
 
 | ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hexagonal-cells.png) | 
 Smallest detector *module*: <br/> -  The individual hexagonal *cells* are the actual sensitive detector units. <br/> They correspond to the so-called reconstructed hits (“rechits”) <br/>  - In this type of module, the cells have an area of 1cm^2 |
