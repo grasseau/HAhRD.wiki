@@ -9,18 +9,28 @@ The measurement is a destructive measurement in the sense that the initial parti
 | ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/endcaps.png) |  <br/> <br/>  <br/> <br/>  <br/> <br/> <br/> <br/> _This image shows a single HGCAL “endcap”, <br/> i.e. one of the two detectors where the particles <br/> from the collisions enter_ |
 | --- | :--- |
 
- [cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hgcal-detector.png) |
 
-| _This image shows a single HGCAL “endcap”, i.e. one of the two detectors where the particles from the collisions enter_ | |
-
-![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hgcal-detector.png)
-_Schematic view of the detector cross-section_
+_Schematic view of the detector cross-section_ <br/>
+![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hgcal-detector.png) 
 
 The detector is organized in layers: 28 layers in the CE-E part, which is in pure silicon, and 12+12 layers in the CE-H part. There are actually two HGCAL detectors, one located at z > 0, the other at z < 0. Only the z>0 endcap is represented above.
 
-![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hgcal-plane.png)
+<!--- ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hgcal-plane.png) --->
 
-The censors have a hexagonal geometry and they grouped into bigger hexagons (see the picture above).
+_Frontal view of two different detector layers (layout).
+The hexagons show the small individual detector modules. Note the difference on the inner and outer edges._
+
+| ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/plane-0.png) |
+ ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/plane-1.png) |
+| -- | --  |
+
+The censors have a hexagonal geometry (called here cells) and they grouped into bigger hexagons called modules (see the picture below).
+| ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/hexagonal-cells.png) | Smallest detector *module*: <br/>
+ * The individual hexagonal *cells* are the actual sensitive detector units. They correspond to the so-called reconstructed hits (“rechits”)
+ * In this type of module, the cells have an area of 1cm^2 |
+| --- | --- |
+
+
 
 The showers of electromagnetic particles (electrons, positrons, photons) are located within the CE-E part 
 
