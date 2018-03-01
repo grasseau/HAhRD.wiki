@@ -5,7 +5,7 @@ The data needs to the CNN classification are in ROOT files (not interesting for 
 
 ## Learning part
 
-We will not learn with the results of the current clustering method. We will learn the CNN with the knowledge of the HGCAL incoming particles: type of the particle, position, energy, and eventually the direction the particles (all this quantities are in the input ROOT file). In addition, some simple synthetic event will be generates to start the learning phasis.
+**We will not learn with the results of the current clustering method. We will learn the CNN with the knowledge of the HGCAL incoming particles: type of the particle, position, energy, and eventually the direction the particles (all this quantities are in the input ROOT file). In addition, some simple synthetic event will be generates to start the learning phase.**
 
 ## Starting code
 
