@@ -13,13 +13,13 @@ For more about the scheduling please see the [GSOC Scheduling](https://developer
  * Since the heterogeneous hexagonal meshes doesn't fit well with the CNN standard tools, the HGCAL mesh must be interpolate on a 3D-rectangular mesh. This a delicate task which must be carefully validated with different resolution of the 3D-rectangular mesh (we will use the old clustering method to validate this step). The estimate time to have an efficient interpolation is at least 2 weeks.
  * coding the filtering part from the events input file with different criteria : particle type, energy, position, direction, area of the detector (select a kind of clusters)
  * Dealing with coding synthetic event (synthetic event must be generated to learn the CNN)
- * coding all the software chain (convolution, pooling, ReLu, NN)
+ * coding all the software chain (convolution, pooling, ReLu, NN) and coding the automatic learning criteria
  * using GPUs platforms / optimization (C++ embedded)
  * visualizing the different stages of the chain
  * coding the module which computes the quality of the classification (compare with the current method used)
  * learning step on simple user-cases (for example photons with high energy or synthetic events)
- * Test / Evaluating the quality of the pipeline on simple particles
- * Adjust the Software chain
+ * Test / Evaluating the quality of the pipeline on the simple user-cases
+ * Adjusting the Software chain
 
 **<a name="PlanB"></a>According to the progress status (result quality, time efficiency, ..)  several ways will be investigated:**
  * adapt the software machinery to deal with more complex events (improvement of event filter or the event generator)  
