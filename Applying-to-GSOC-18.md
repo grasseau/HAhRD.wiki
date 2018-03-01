@@ -9,8 +9,8 @@ Based on our GSOC'18 proposal and the guidelines below, we (applicants and mento
 
 For more about the scheduling please see the [GSOC Scheduling](https://developers.google.com/open-source/gsoc/timeline)
 
-Guidelines for the scheduling:
- * ** Since the heterogeneous hexagonal meshes doesn't fit well with the CNN standard tools, the HGCAL mesh must be interpolate on a 3D-rectangular mesh. This a delicate task which must be carefully validated with different resolution of the 3D-rectangular mesh (we will use the old clustering method to validate this step). The estimate time to have an efficient interpolation is at least 2 weeks.**  
+**Guidelines for the scheduling:**
+ * Since the heterogeneous hexagonal meshes doesn't fit well with the CNN standard tools, the HGCAL mesh must be interpolate on a 3D-rectangular mesh. This a delicate task which must be carefully validated with different resolution of the 3D-rectangular mesh (we will use the old clustering method to validate this step). The estimate time to have an efficient interpolation is at least 2 weeks.**  
  * coding the filtering part from the events input file with different criteria : particle type, energy, position, direction, area of the detector (select a kind of clusters)
  * Dealing with coding synthetic event (synthetic event must be generated to learn the CNN)
  * coding all the software chain (convolution, pooling, ReLu, NN)
@@ -21,12 +21,11 @@ Guidelines for the scheduling:
  * Test / Evaluating the quality of the pipeline on simple particles
  * Adjust the Software chain
 
-**According to the progress status (result quality, time efficiency, ..)  several ways will be investigated:
- * adapt the software machinery to deal with more complex events (event filter, improving the  
+**<a name="PlanB"></a>According to the progress status (result quality, time efficiency, ..)  several ways will be investigated:**
+ * adapt the software machinery to deal with more complex events (improvement of event filter or the event generator)  
  * take into account other sensors of the HGCAL detector (scintillator region)
  * improve the visualization of the intermediate states of the CNN (how get relevant information 
-    from the different modules of the CNN to improve it) 
-**
+    from the different modules of the CNN to improve it)
 
 
 ## Evaluating the candidates
