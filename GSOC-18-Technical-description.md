@@ -14,7 +14,7 @@ The [starting code](https://github.com/grasseau/HAhRD/blob/master/GSOC18/process
 #### Vocabulary:
 | Suffix/prefix used | Definition |
 | ------------------ | ---------- |
-| rechit    | a recorded event in one cell of the detector |
+| rechit    | a recorded event (energy deposit) in one cell of the detector |
 | _x,_y,_z    | position (of a hit) |
 | _energy  | Energy deposit in the cell (sensor) |
 | _layer   | Layer index (52 layers/plane) |
