@@ -10,3 +10,18 @@ The data needs to the CNN classification are in ROOT files (not interesting for 
 ## Starting code
 
 The [starting code](https://github.com/grasseau/HAhRD/blob/master/GSOC18/processing.ipynb) is a simple python code, performing a post-processing to analyze the current clustering algorithm. All python tools are in this file to get all data for CNN processing. To run it, please, download it (processing.ipynb) an run with Jupyter notebook or adapt the Jupyter file to simple python file. The path to the input ROOT file must be adjusted.
+
+#### Vocabulary:
+| Suffix/prefix used | Definition |
+| ------------------ | ---------- |
+| rechit    | a recorded event in one cell of the detector |
+| _x,_y,_z    | position (of a hit) |
+| _energy  | Energy deposit in the cell (sensor) |
+| _layer   | Layer index (52 layers/plane) |
+| _cluster2d | Cluster index found by the current clustering algorithm |
+| genpart | Characteristics of the simulated particle (considered as the truth information to learn the CNN) |
+| _posx,_posy,_posz    | position of the HGCAL in-going particle |
+| _gen | Type of the particle (photon, electron, ...) |
+| _eta, _phi | Angles of the incident particle |
+| pt | Transverse momentum of the particle (projection of the particle momentum on the perpendicular plane of the beam (HGCAL detector axis) |
+
