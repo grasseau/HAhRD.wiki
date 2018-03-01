@@ -20,8 +20,8 @@ The [starting code](https://github.com/grasseau/HAhRD/blob/master/GSOC18/process
 | _layer   | Layer index (52 layers/plane) |
 | _cluster2d | Cluster index found by the current clustering algorithm |
 | genpart | Characteristics of the simulated particle (considered as the truth information to learn the CNN) |
-| _posx,_posy,_posz    | position of the HGCAL in-going particle |
-| _gen | Type of the particle (photon, electron, ...) |
-| _eta, _phi | Angles of the incident particle |
+| _reachedEE | Particle which reach the HGCAl EE part, meaning that the particle enter in HGCAL |
 | _pid | Particle type  (photon, electron, ...) |
+| _posx,_posy,_posz    | position of the HGCAL in-going particle |
+| _eta, _phi | Angles of the incident particle |
 | pt | Transverse momentum of the particle (projection of the particle momentum on the perpendicular plane of the beam (HGCAL detector axis) |
