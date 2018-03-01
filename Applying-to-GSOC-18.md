@@ -21,7 +21,9 @@ For more about the scheduling please see the [GSOC Scheduling](https://developer
  * Test / Evaluating the quality of the pipeline on the simple user-cases
  * Adjusting the Software chain
 
-#### According to the progress status (result quality, time efficiency, ..)  several ways will be investigated:
+#### Other possibilities
+
+  According to the progress status (result quality, time efficiency, ..)  several ways will be investigated:
  * adapt the software machinery to deal with more complex events (improvement of event filter or the event generator)  
  * take into account other sensors of the HGCAL detector (scintillator region)
  * improve the visualization of the intermediate states of the CNN (how get relevant information 
