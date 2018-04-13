@@ -3,7 +3,7 @@ The High Granularity CALorimeter (HGCAL) is a project of a new sub-detector for 
 ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/cms-detector.png)
 
 The Compact Muon Solenoid is one of the two multi-purpose detectors collecting the information of the collisions (mostly proton-proton) produced by the LHC. It has been taking data since 2009. At the end of 2023, the current endcap calorimeters will have to be replaced. Indeed, due to the irradiation caused by the particles, the intrinsic properties will be too degraded for the next high luminosity data-taking period. The calorimeter is in charge of measuring the energy and the positions of the particles that enter into the detector. The calorimeter brings as well information on the type of particles (photon or electron or hadrons).
-The measurement is a destructive measurement in the sense that the initial particle is destroyed in the process. A first interaction with the absorber material of the detector, creating daughter particles that will in-turn interact and produce other particles. It thus creates a "shower" of particles. The process stops when the energies of the particles of the shower are too small to interact. The daughter particles deposit is detected in the active parts of the detector, which mostly consists of silicon censors in the case of HGCAL.
+The measurement is a destructive measurement in the sense that the initial particle is destroyed in the process. A first interaction with the absorber material of the detector, creating daughter particles that will in-turn interact and produce other particles. It thus creates a "shower" of particles. The process stops when the energies of the particles of the shower are too small to interact. The daughter particles deposit is detected in the active parts of the detector, which mostly consists of silicon sensors in the case of HGCAL.
 
 
 | ![cms](https://github.com/grasseau/HAhRD/blob/master/Documentation/endcaps.png) |  <br/> <br/>  <br/> <br/>  <br/> <br/> <br/> <br/> This image shows a single HGCAL “endcap”, <br/> i.e. one of the two detectors where the particles <br/> from the collisions enter |
@@ -27,7 +27,7 @@ The hexagons show the small individual detector _modules_. Note the difference o
 
 
 
-**The censors have a hexagonal geometry called here _cells_, and they grouped into bigger hexagons called _modules_ (see the picture below).**
+**The sensors have a hexagonal geometry called here _cells_, and they grouped into bigger hexagons called _modules_ (see the picture below).**
 
 | <img src="https://github.com/grasseau/HAhRD/blob/master/Documentation/hexagonal-cells.png" alt="cms" width="600" height="300">  | 
  Smallest detector *module*: <br/> -  The individual hexagonal _cells_ are the actual sensitive detector units.  They correspond to the so-called reconstructed hits (“rechits”).  <br/> There two kinds of resolutions for the _modules_: <br/> - for region far from the center of the plane (beam line), the cells have an area of 1cm^2 (low resolution - pale green & orange hexagon of the above plot) <br/> - for region near the center of the plane (beam line), the cells are 0.5cm^2 area are located in the (high resolution - dark green & orange hexagon of the above plot) |
