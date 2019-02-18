@@ -13,6 +13,4 @@ The aim of this project is to investigate new methods based on statistics, Machi
 
 ## [Current status](Current-Status)
 
-## [The current clustering process](Current-clustering-process)
-
-## [GSOC'18 proposal](GSOC-18-proposal)
+## [GSOC'19 proposal](GSOC-19-proposal)
