@@ -1,0 +1,3 @@
+## The Data set
+The data set we will use is a list of 3D-interpolated energy deposits in the HGCAL detector. In the next we call this data 3D-HGCAL images or HGCAL images. There are 3D-images with one channel for each pixel (or voxel), it can be compared with a grey image but with real value (real16 or real32). This is very important to keep the floating value resolution in the GSOC coding period.
+
