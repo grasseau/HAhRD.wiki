@@ -10,8 +10,8 @@ Base on [Mask R-CNN implementation](https://github.com/matterport/Mask_RCNN/tree
 4. Extent to 3D-floating to the remaining useful modules (I/O, configurations, etc.). 
 
 ## Optional
-According the student skills one or more tasks could be added in the student proposal
-* Extent to other tools like visualization, evaluation.
-* Training on a simple cases (3D HGCAL images). Validation.
-* Test on more complex cases
+According to the student skills one or more tasks could be added in the student scheduling. By priority order:
+* Train and evaluate on a simple cases (3D HGCAL images)
+* Extent to other tools : visualization, evaluation.
+* Train on more complex cases (required to build synthetic events or tools to define bounding boxes and masks on real data)
 * Optimize the efficiency of the whole process (training and evaluation).
