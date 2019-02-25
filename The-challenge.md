@@ -14,4 +14,5 @@ According to the student skills one or more tasks could be added in the student 
 * Train and evaluate on a simple cases (3D HGCAL images)
 * Extent to other tools : visualization, evaluation.
 * Train on more complex cases (required to build synthetic events or tools to define bounding boxes and masks on real data to feed the training part)
+* Add a regression module (to evaluate the energy for instance)
 * Optimize the efficiency of the whole process (training and evaluation).
