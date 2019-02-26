@@ -8,12 +8,12 @@ Base on [Mask R-CNN implementation](https://github.com/matterport/Mask_RCNN/tree
 2. Extend to 3D-floating the Feature Pyramid Network (FPN) module.
 3. Extend to 3D-floating the Region Proposal Network (RPN) with anchor extensions.
 4. Extent to 3D-floating to the remaining useful modules (I/O, configurations, etc.). 
+5. Build synthetic events or tools to define bounding boxes and masks on real data to feed the training process
+6. Train and evaluate on a simple cases (3D HGCAL images)
+7. Extent to other tools : visualization, evaluation.
 
 ## Optional
 According to the student skills one or more tasks could be added in the student scheduling. By priority order:
-* Build synthetic events or tools to define bounding boxes and masks on real data to feed the training process
-* Train and evaluate on a simple cases (3D HGCAL images)
-* Extent to other tools : visualization, evaluation.
 * Train on more complex cases 
 * Change the FPN and RPN algorithm using the physics knowledge (the detector) 
 * Add a regression module (to evaluate the energy for instance)
