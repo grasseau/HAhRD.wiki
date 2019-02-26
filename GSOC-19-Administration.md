@@ -8,4 +8,4 @@ For more information, please read [this](https://google.github.io/gsocguides/stu
 
 Documentation:
 * [GSOC student & mentor Guide](https://developers.google.com/open-source/gsoc/resources/guide)
-* [Scheduling](https://developers.google.com/open-source/gsoc/timeline)
+* [Schedule](https://developers.google.com/open-source/gsoc/timeline)
