@@ -15,6 +15,6 @@ According to the student skills one or more tasks could be added in the student 
 * Train and evaluate on a simple cases (3D HGCAL images)
 * Extent to other tools : visualization, evaluation.
 * Train on more complex cases 
-* Change the FPN and RPN algorithm with closer inputs coming from the physics 
+* Change the FPN and RPN algorithm using the physics knowledge (the detector) 
 * Add a regression module (to evaluate the energy for instance)
 * Optimize the efficiency of the whole process (training and evaluation).
