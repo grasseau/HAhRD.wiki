@@ -12,6 +12,6 @@
 
 * General questions
 
-    3. What will be your debugging strategy?
-    3. Have you ideas how to make stages in the development with their tests (debugging) to control the new implementation?
-    3. Have you good skills in debugging with TensorFlow and Keras?
+    3. What will be your debugging strategy ?
+    3. Have you ideas how to make stages in the development with their tests (debugging) to control the new implementation ?
+    3. Have you good skills in debugging with TensorFlow and Keras ?
