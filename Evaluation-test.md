@@ -7,7 +7,9 @@
 1. Rewrite the RPN module (TensorFlow graph) of the matterport implementation for 3D.
     1. One or 2 functions must be rewritten
     1. Specify if required, changes in the '''config''' class
+
 2. Questions about rewriting RPN module (:construction:in construction:construction:)
+
 3. General questions
     3. What will be your debugging strategy
     3. Have you ideas to make stages in the development with their tests (debugging) to control the new implementation
