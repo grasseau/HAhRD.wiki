@@ -1,7 +1,7 @@
 ## Guideline for the evaluation tests
 * Please, when it is required, provide a source code with only the modified functions (not all the implementation) and modify the strict minimum (a "diff" will be done)
 * Modify or Add comments if necessary
-* Please, answer to the questions with relevant (only few lines)
+* Please, answer to the questions with relevant points (only few lines)
 
 ## Evaluation test
 * Rewrite the RPN module (TensorFlow graph) of the matterport implementation for 3D.
