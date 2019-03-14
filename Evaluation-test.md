@@ -11,6 +11,7 @@
 2. Questions about rewriting RPN module (:construction:in construction:construction:)
 
 3. General questions
+
     3. What will be your debugging strategy
     3. Have you ideas to make stages in the development with their tests (debugging) to control the new implementation
     3. Have you good skills in debugging with TensorFlow and Keras
