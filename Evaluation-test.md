@@ -4,11 +4,13 @@
 * Please, answer to the questions with relevant points (only few lines)
 
 ## Evaluation test
-* Rewrite the RPN module (TensorFlow graph) of the matterport implementation for 3D.
+* Rewrite the RPN building i.e. the TensorFlow/Keras graph of the matterport implementation for 3D images.
     1. One or 2 functions must be rewritten
     1. Specify if required, changes in the '''config''' class
 
 * Questions about rewriting RPN module (:construction:in construction:construction:)
+
+    1. It seems that '''build_rpn_model''' function returns values with '''[batch, H * W * anchors_per_location, x ]''' shapes. Where we can find in the code that RPN module depends on FPN ?
 
 * General questions
 
