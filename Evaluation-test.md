@@ -8,9 +8,9 @@
     1. One or 2 functions must be rewritten
     1. Specify if required, changes in the `config` class
 
-* Questions about rewriting RPN module (:construction:in construction:construction:)
+* Questions about rewriting RPN module 
 
-    1. It seems that `build_rpn_model` function returns values with `[batch, H * W * anchors_per_location, x ]` shapes. Where we can find in the code that the RPN module depends on the different levels of the FPN ? (3 lines max)
+    1. It seems that `build_rpn_model` function returns values with `[batch, H * W * anchors_per_location, x ]` shapes. Where can we find in the code that the RPN module depends on the different levels of the FPN ? (5 lines max)
 
 * General questions
 
