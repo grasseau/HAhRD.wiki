@@ -14,7 +14,7 @@
 
 * General questions
 
-    3. Where in the code (the function / method / class) are used to select `anchors` ? (5 mlnes max)
+    3. Where in the code (the function / method / class) are used to select `anchors` ? (5 lines max)
     3. What will be your debugging strategy ? (5 lines max)
     3. Have you ideas how to make stages in the development with their tests (debugging) to control the new 3D implementation ? (5 lines max)
     3. Have you good skills in debugging with TensorFlow and Keras ? (5 lines)
