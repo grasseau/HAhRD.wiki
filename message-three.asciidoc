@@ -1,0 +1,14 @@
+
+## News about Evaluation tests and others
+
+Hi all,
+
+* Please, remember the proposal dead line submission is on April the 9th
+  (the proposal submission starts on th March the 25th)
+* Please, find here the evaluation test
+  (the answer dead line should be April the 9th)
+  https://github.com/grasseau/HAhRD/wiki/Evaluation-test
+
+Best regards,
+
+Gilles, for mentors
