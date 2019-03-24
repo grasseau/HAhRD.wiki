@@ -6,5 +6,5 @@
 -->
 ## [The HAhRD proposal](https://hepsoftwarefoundation.org/gsoc/2019/proposal_HAhRD_3D-ObjectDetection.html)
 ## [The technical challenge](The-challenge)
-## [GSOC'19 Evaluation test](Evaluation-tests) 
+## [GSOC'19 Evaluation test](Evaluation-test) 
 ## [Messages sent to candidates](messages)
