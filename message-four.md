@@ -10,9 +10,9 @@ Last recommendations for your proposal:
   * R1 - Try to  divide you "coding schedule" in 3 phases (with tasks inside) which
         correspond to the mentors evaluations. Just to be paid if the schedule
         is respected.
-        "Phase 1 evaluation deadline" : 28th June
-        "Phase 2 evaluation deadline" : 26th July
-        "Phase 3 evaluation deadline" : 26th August
+       * "Phase 1 evaluation deadline" : 28th June
+       * "Phase 2 evaluation deadline" : 26th July
+       * "Phase 3 evaluation deadline" : 26th August
 
   * R2 - The main target of this GSOC, is to have a very good 3D MaskRCNN
         implementation for training and evaluation : tested, debugged,
@@ -30,6 +30,7 @@ Last recommendations for your proposal:
       + Optimize the efficiency of the whole process (training and evaluation).
       + Build 3D visualization tools (or other data-mining tools) to help
           the training parametrization.
+
     Please write it in "Phase 4" optional work section in which you specify that it
     will be started if the 3 main Phases are done.
 
