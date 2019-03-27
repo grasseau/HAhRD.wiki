@@ -7,7 +7,7 @@ have less than one week (after the 9th April)  to evaluate your
 proposals and "Evaluation tests". So, please, be on time.
 
 Last recommendations for your proposal:
-  *R1 - Try to  divide you "coding schedule" in 3 phases (with tasks inside) which
+  * R1 - Try to  divide you "coding schedule" in 3 phases (with tasks inside) which
         correspond to the mentors evaluations. Just to be paid if the schedule
         is respected.
         "Phase 1 evaluation deadline" : 28th June
