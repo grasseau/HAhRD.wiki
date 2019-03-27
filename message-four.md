@@ -30,8 +30,8 @@ Last recommendations for your proposal:
       + Optimize the efficiency of the whole process (training and evaluation).
       + Build 3D visualization tools (or other data-mining tools) to help
           the training parametrization.
-       Please write it in "Phase 4" optional work section in which you specify that it
-       will be started if the 3 main Phases are done.
+    Please write it in "Phase 4" optional work section in which you specify that it
+    will be started if the 3 main Phases are done.
 
 
 Thank you for reading.
